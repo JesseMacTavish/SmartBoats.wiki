@@ -58,11 +58,17 @@ The results are shown in the chart below with the points count and generations c
 In the first comparison, considering the round time limit of 10 seconds, it was assumed that the full potential of the powerups was not discovered, because Agents would often run out of time before they could use them. Since the powerups remained active until the end of the round, it should have given a big boost for the Abled Agents performance and given a better picture of the difference between the two types of Agents. It was decided to increase the round time by 10 seconds, making it 20s for each generation round. Parameters for the second comparison:
 
 •	Round Time: 20s 
+
 •	Boxes in the area: 150
+
 •	Powerups in the area: 80
+
 •	Boats: 15
+
 •	Abled Boats: 15
+
 •	Pirates: 8
+
 •	Abled Pirates: 8
 
 Unfortunately, due to negative mutation in the Abled Pirate the results were a little tainted, since the Pirates would often run away from or ignore the Boats they needed to catch leaving their score abnormally low.
