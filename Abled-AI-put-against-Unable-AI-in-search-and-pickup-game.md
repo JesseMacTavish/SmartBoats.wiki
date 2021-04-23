@@ -55,6 +55,8 @@ The results are shown in the chart below with the points count and generations c
 
 ![](https://i.gyazo.com/c120e4f20812892a56420a2b49d17163.png)
 
+![](https://drive.google.com/drive/my-drive)
+
 In the first comparison, considering the round time limit of 10 seconds, it was assumed that the full potential of the powerups was not discovered, because Agents would often run out of time before they could use them. Since the powerups remained active until the end of the round, it should have given a big boost for the Abled Agents performance and given a better picture of the difference between the two types of Agents. It was decided to increase the round time by 10 seconds, making it 20s for each generation round. Parameters for the second comparison:
 
 •	Round Time: 20s 
