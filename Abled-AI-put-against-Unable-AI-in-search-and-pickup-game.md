@@ -1,7 +1,7 @@
 # Introduction 
 This project compares two types of Artificial Intelligence Agents, one abled and another one unable. The prototype is based on a simple game SmartBoats in Unity from Yvens Rebouças Serpa, where the Boats Agents and the Pirate Agents compete against each other in obtaining the highest score. Boats obtain points by collecting the Boxes that are scattered around the area and Pirates obtain less points by collecting those Boxes but get significantly more for catching smaller Boats. They play a short round after which the winner is chosen that is then used in creating a next generation of Agents for the next round using his properties. Together this makes a competition of ever evolving Agents in a free-for-all collect game. 
 The goal of this project was to add a new type for each Agent, Abled Boat and Abled Pirates, that could use newly implemented powerup pickups and comparing their score output to the normal unable Agents to verify the efficiency of the implementation.
- 
+ ![](https://i.gyazo.com/7ac3c73bd611c0428dfff2b3bf364f33.png)
 
 # Implementation
 The implementation involves 3 powerups pickups and Abled Boat with Abled Pirate agents. The powerups are as followed:
