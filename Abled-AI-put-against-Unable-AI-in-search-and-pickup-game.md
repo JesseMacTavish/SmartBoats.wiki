@@ -23,3 +23,5 @@ The implementation involves 3 powerups pickups and Abled Boat with Abled Pirate 
 The abled agents are generated separately from the normal ones and are indicated with a big red flag. Unlike the normal ones, they can detect and pick up the powerups that are scattered randomly around the play area along with box pickups. 
 
 All agents go for the highest value object in their field of vision and that value is determined by the objects weight and the distance factor, so that they go for the closest object that they are interested in. Abled agents additionally calculate the value of the powerups by their weight, distance factor and also the environment factor, which rises with the more objects there are in the Agent’s field of vision. It is made this way so that the Agents prioritize picking up powerups first when surrounded by a lot of objects to get the maximum benefit from the powerup. 
+
+Agent’s properties mutate with each generation, endorsing change in their behavior, good or bad. Then the next generation inherits those properties from the best performing agent and mutates those properties even further simulating learning. 
