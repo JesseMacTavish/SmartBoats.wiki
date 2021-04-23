@@ -27,4 +27,4 @@ All agents go for the highest value object in their field of vision and that val
 Agent’s properties mutate with each generation, endorsing change in their behavior, good or bad. Then the next generation inherits those properties from the best performing agent and mutates those properties even further simulating learning. 
 
 
-![](https://gyazo.com/d50dfcd9c3613eb2392a43e9a781421c)
+![](https://i.gyazo.com/d50dfcd9c3613eb2392a43e9a781421c.mp4)
