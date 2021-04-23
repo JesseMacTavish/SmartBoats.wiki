@@ -1,1 +1,1 @@
-Welcome to the SmartBoats wiki!
+# Introduction
