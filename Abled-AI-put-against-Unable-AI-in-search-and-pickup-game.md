@@ -28,3 +28,40 @@ Agent’s properties mutate with each generation, endorsing change in their beha
 
 
 ![](https://i.gyazo.com/d50dfcd9c3613eb2392a43e9a781421c.mp4)
+
+# Results
+Playtesting showed that the negative mutation for the powerups factors had an opposite effect on Abled Agents which resulted in them staying away from the powerups, rather than picking them up. It persisted through dozens of generations in multiple simulations, so it was decided to restrain negative mutation so that it would not repel Abled Agents. The following comparisons were made with this negative mutation restraint. 
+
+The first comparison between the winners was run using these game parameters:
+
+•	Round Time: 10s 
+•	Boxes in the area: 150
+•	Powerups in the area: 80
+•	Boats: 15
+•	Abled Boats: 15
+•	Pirates: 8
+•	Abled Pirates: 8
+
+Winner scores of all Agents through 100 rounds were accounted for and a conclusion was made that the Abled Agents performed better than the unable ones. Abled Boats would always outperform the normal Boats by average of 5 points. Abled Pirates, on the other hand, were not stable all the time and sometimes got defeated by unable Pirates, but still held a very high win rate by a margin.
+
+The results are shown in the chart below with the points count and generations count as the values:
+
+![](https://i.gyazo.com/c120e4f20812892a56420a2b49d17163.png)
+
+In the first comparison, considering the round time limit of 10 seconds, it was assumed that the full potential of the powerups was not discovered, because Agents would often run out of time before they could use them. Since the powerups remained active until the end of the round, it should have given a big boost for the Abled Agents performance and given a better picture of the difference between the two types of Agents. It was decided to increase the round time by 10 seconds, making it 20s for each generation round. Parameters for the second comparison:
+
+•	Round Time: 20s 
+•	Boxes in the area: 150
+•	Powerups in the area: 80
+•	Boats: 15
+•	Abled Boats: 15
+•	Pirates: 8
+•	Abled Pirates: 8
+
+Unfortunately, due to negative mutation in the Abled Pirate the results were a little tainted, since the Pirates would often run away from or ignore the Boats they needed to catch leaving their score abnormally low.
+
+While, Abled Pirates lost against normal Pirates, Abled Boats gained even a bigger advantage against normal Boats and were ahead of them by an average of 7 points.
+
+![](https://i.gyazo.com/d61e53f10589153143f4361557fdf456.png)
+
+In conclusion, it was clear that the Abled Agents generally performed better than Unable Agents with the right use of the powerups throughout the play area. However, the learning capabilities of the Agents remained stagnant, either because of poor mutations or because of an insufficient number of generations simulations.
