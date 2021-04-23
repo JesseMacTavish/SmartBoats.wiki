@@ -8,13 +8,13 @@ The goal of this project was to add a new type for each Agent, Abled Boat and Ab
 The implementation involves 3 powerups pickups and Abled Boat with Abled Pirate agents. The powerups are as followed:
 
 * •	Speed powerup – Blue
-
    o	Doubles the speed of the agent
 
-•	Pull powerup - Purple
-o	Slowly pulls all interesting for the agent objects in its view towards him
-•	Multiplier powerup – Green
-o	Doubles the points that the agents gain
+* •	Pull powerup - Purple
+   o	Slowly pulls all interesting for the agent objects in its view towards him
+
+* •	Multiplier powerup – Green
+   o	Doubles the points that the agents gain
 
 
 The abled agents are generated separately from the normal ones and are indicated with a big red flag. Unlike the normal ones, they can detect and pick up the powerups that are scattered randomly around the play area along with box pickups. 
